@@ -90,16 +90,7 @@ Web-Scraping-and-Data-Engineering-Assignments/
 │
 ├── Assignment-3.ipynb
 ├── Assignment-4.ipynb
-│
-├── datasets/
-│   ├── task_data.csv
-│   ├── flipkart_tvs.csv
-│   ├── flipkart_books.csv
-│   ├── flipkart_mobiles.csv
-│   └── bikes.csv
-│
 ├── README.md
-└── requirements.txt
 ```
 
 *Note: The datasets folder contains exported CSV files when generated and added to the repository.*
